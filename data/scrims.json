@@ -1,0 +1,42 @@
+[
+    {
+        "id": 1,
+        "opponent": "RRQ Academy",
+        "date": "2026-12-31",
+        "time": "19:00",
+        "format": "BO3",
+        "status": "Terjadwal",
+        "notes": "Fokus latihan rotasi early game",
+        "deleted_at": "2026-12-30 13:04:18"
+    },
+    {
+        "id": 2,
+        "opponent": "ONIC Prodigy",
+        "date": "2026-12-28",
+        "time": "20:00",
+        "format": "BO3",
+        "status": "Menang",
+        "notes": "Draft pick jungler sangat efektif",
+        "deleted_at": "2026-12-30 13:04:21"
+    },
+    {
+        "id": 3,
+        "opponent": "onic academy",
+        "date": "2026-12-31",
+        "time": "20:00",
+        "format": "BO3",
+        "status": "Terjadwal",
+        "notes": "",
+        "deleted_at": null
+    },
+    {
+        "id": 4,
+        "opponent": "onic academy",
+        "date": "2026-12-23",
+        "time": "19:00",
+        "format": "BO1",
+        "status": "Menang",
+        "notes": "",
+        "deleted_at": null
+    }
+]
